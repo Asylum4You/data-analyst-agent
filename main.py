@@ -458,5 +458,5 @@ When answering questions:
         filter_rows,
         groupby_aggregate,
     ],
-    connectors=[agents.connector("google_drive")],
+    connectors=[],
 )
