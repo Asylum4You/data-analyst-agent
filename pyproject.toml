@@ -5,6 +5,7 @@ description = "A conversational data analyst agent for CSV files in Google Drive
 readme = "README.md"
 requires-python = ">=3.12,<3.15"
 dependencies = [
+    "mistralai>=3.12.0",
     "mistralai-agents>=1.2.0",
     "pandas>=2.0.0",
 ]
