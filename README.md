@@ -36,6 +36,26 @@ export MISTRAL_API_KEY="your-api-key"
 uv run agents chat
 ```
 
+### Minimal chat completion
+
+`main.py` includes a runnable chat completion request using the official Python SDK (`mistralai`) and the `mistral-small-latest` model.
+
+From the project folder:
+
+1. Install the official SDK and sync the project's dependencies:
+   ```bash
+   uv add mistralai
+   ```
+2. Create an API key in [Mistral Studio](https://console.mistral.ai): open **API Keys**, select **New key**, enter a name and expiration, choose a connector access scope, then create and copy the key. The full key is shown only once.
+3. Set the key in your terminal:
+   ```bash
+   export MISTRAL_API_KEY="your-api-key"
+   ```
+4. Run the request from the project folder:
+   ```bash
+   uv run python main.py
+   ```
+
 ### Load a CSV File
 
 ```

@@ -373,12 +373,14 @@ name = "data-analyst-agent"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "mistralai" },
     { name = "mistralai-agents" },
     { name = "pandas" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "mistralai", specifier = ">=3.12.0" },
     { name = "mistralai-agents", specifier = ">=1.2.0" },
     { name = "pandas", specifier = ">=2.0.0" },
 ]

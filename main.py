@@ -17,11 +17,13 @@ state works correctly per-session.
 """
 
 import io
+import os
 import re
 from typing import Any, Literal
 
 import pandas as pd
 from mistralai import agents
+from mistralai.client import Mistral
 
 
 # Session state storage - this is reset at the start of each new session
@@ -460,3 +462,16 @@ When answering questions:
     ],
     connectors=[],
 )
+
+
+def main() -> None:
+    client = Mistral(api_key=os.environ["MISTRAL_API_KEY"])
+    chat_response = client.chat.complete(
+        model="mistral-small-latest",
+        messages=[{"role": "user", "content": "Hello, Mistral!"}],
+    )
+    print(chat_response.choices[0].message.content)
+
+
+if __name__ == "__main__":
+    main()
