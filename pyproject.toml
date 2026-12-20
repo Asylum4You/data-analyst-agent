@@ -1,0 +1,20 @@
+[project]
+name = "data-analyst-agent"
+version = "0.1.0"
+description = "A conversational data analyst agent for CSV files in Google Drive"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+    "pandas>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
+
+[tool.uv]
+exclude-newer = "2025-01-01T00:00:00Z"
